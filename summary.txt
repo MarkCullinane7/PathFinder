@@ -1,0 +1,15 @@
+bfs1:
+Path cost: 87.5
+Nodes expanded: 2051
+
+dfs1:
+Path cost: 852.5
+Nodes expanded: 1916
+
+gbfs1:
+Path cost: 94
+Nodes expanded: 171
+
+astar1 (needs work):
+Path cost: 88.5
+Nodes expanded: 1642 

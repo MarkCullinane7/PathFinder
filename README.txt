@@ -1,0 +1,1 @@
+The program can properly display DFS, BFS, and GBFS. To operate, give input from 1 - 4.
